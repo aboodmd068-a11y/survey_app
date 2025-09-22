@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible" />
+  <meta name="description" content="Survey App Jordan (Flutter Web)" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Survey App Jordan</title>
+
+  <!-- Flutter bootstrapping -->
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+<script src="flutter_bootstrap.js" async></script>
+
+<!-- Firebase JS SDKs (Compat) -->
+<script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore-compat.js"></script>
+
+<script>
+  // 🔽 استبدل القيم التالية بالقيم من Firebase Console (Web app)
+  const firebaseConfig = {
+    apiKey: "YOUR_API_KEY",
+    authDomain: "YOUR_AUTH_DOMAIN",
+    projectId: "YOUR_PROJECT_ID",
+    storageBucket: "YOUR_STORAGE_BUCKET",
+    messagingSenderId: "YOUR_SENDER_ID",
+    appId: "YOUR_APP_ID",
+    // لو ظهر عندك measurementId انسخه هنا أيضاً (اختياري)
+    // measurementId: "YOUR_MEASUREMENT_ID"
+  };
+
+  // إنشاء تطبيق Firebase الافتراضي للويب
+  firebase.initializeApp(firebaseConfig);
+</script>
+</body>
+</html>

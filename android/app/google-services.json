@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062359782702",
+    "project_id": "survey-app-jordan",
+    "storage_bucket": "survey-app-jordan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062359782702:android:c8fd4062e609b44953d6bf",
+        "android_client_info": {
+          "package_name": "com.survey.jordanapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZs0JQcR0cwplDvS1ADaZASzvdWpWHdkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
